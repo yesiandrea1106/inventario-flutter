@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527937802645",
+    "project_id": "castilloazul-a1141",
+    "storage_bucket": "castilloazul-a1141.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527937802645:android:cd8b07152098265d5fe69c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW4CF8GDbO_IVkeCzJv2bqYsLgj8zo53k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
